@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/KalpanaMishra01/LeetCode/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/KalpanaMishra01/LeetCode/tree/master/0011-container-with-most-water) |
 | [0217-contains-duplicate](https://github.com/KalpanaMishra01/LeetCode/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/KalpanaMishra01/LeetCode/tree/master/0238-product-of-array-except-self) |
 ## Hash Table
@@ -32,4 +33,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/KalpanaMishra01/LeetCode/tree/master/0009-palindrome-number) |
+## Two Pointers
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/KalpanaMishra01/LeetCode/tree/master/0011-container-with-most-water) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/KalpanaMishra01/LeetCode/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
