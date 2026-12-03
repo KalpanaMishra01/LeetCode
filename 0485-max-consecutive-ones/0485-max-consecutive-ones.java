@@ -10,7 +10,7 @@ class Solution {
                 maxcount = Math.max(maxcount , count);
                 count = 0;
             }
-            maxcount = Math.max(maxcount , count);
+            maxcount = Math.max(maxcount , count); // if it doesn't works at last condition see case 1
         }
         return maxcount;
     }
