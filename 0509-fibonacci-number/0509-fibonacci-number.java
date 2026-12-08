@@ -1,5 +1,5 @@
 class Solution {
-    static int count = 1;
+    int count = 1;
     public int fib(int n) {
         if(count == 0){
             return fib(n-1) + fib(n-2);
