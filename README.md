@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/KalpanaMishra01/LeetCode/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/KalpanaMishra01/LeetCode/tree/master/0011-container-with-most-water) |
+| [0035-search-insert-position](https://github.com/KalpanaMishra01/LeetCode/tree/master/0035-search-insert-position) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/KalpanaMishra01/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0217-contains-duplicate](https://github.com/KalpanaMishra01/LeetCode/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/KalpanaMishra01/LeetCode/tree/master/0238-product-of-array-except-self) |
@@ -63,4 +64,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/KalpanaMishra01/LeetCode/tree/master/0509-fibonacci-number) |
+## Binary Search
+|  |
+| ------- |
+| [0035-search-insert-position](https://github.com/KalpanaMishra01/LeetCode/tree/master/0035-search-insert-position) |
 <!---LeetCode Topics End-->
