@@ -17,12 +17,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/KalpanaMishra01/LeetCode/tree/master/0485-max-consecutive-ones) |
 | [0912-sort-an-array](https://github.com/KalpanaMishra01/LeetCode/tree/master/0912-sort-an-array) |
 | [1051-height-checker](https://github.com/KalpanaMishra01/LeetCode/tree/master/1051-height-checker) |
+| [1122-relative-sort-array](https://github.com/KalpanaMishra01/LeetCode/tree/master/1122-relative-sort-array) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/KalpanaMishra01/LeetCode/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/KalpanaMishra01/LeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/KalpanaMishra01/LeetCode/tree/master/0242-valid-anagram) |
+| [1122-relative-sort-array](https://github.com/KalpanaMishra01/LeetCode/tree/master/1122-relative-sort-array) |
 ## Sorting
 |  |
 | ------- |
@@ -31,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/KalpanaMishra01/LeetCode/tree/master/0242-valid-anagram) |
 | [0912-sort-an-array](https://github.com/KalpanaMishra01/LeetCode/tree/master/0912-sort-an-array) |
 | [1051-height-checker](https://github.com/KalpanaMishra01/LeetCode/tree/master/1051-height-checker) |
+| [1122-relative-sort-array](https://github.com/KalpanaMishra01/LeetCode/tree/master/1122-relative-sort-array) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -85,16 +88,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/KalpanaMishra01/LeetCode/tree/master/0075-sort-colors) |
+| [1122-relative-sort-array](https://github.com/KalpanaMishra01/LeetCode/tree/master/1122-relative-sort-array) |
 ## Bubble Sort
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/KalpanaMishra01/LeetCode/tree/master/0075-sort-colors) |
 | [1051-height-checker](https://github.com/KalpanaMishra01/LeetCode/tree/master/1051-height-checker) |
+| [1122-relative-sort-array](https://github.com/KalpanaMishra01/LeetCode/tree/master/1122-relative-sort-array) |
 ## Counting Sort
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/KalpanaMishra01/LeetCode/tree/master/0912-sort-an-array) |
 | [1051-height-checker](https://github.com/KalpanaMishra01/LeetCode/tree/master/1051-height-checker) |
+| [1122-relative-sort-array](https://github.com/KalpanaMishra01/LeetCode/tree/master/1122-relative-sort-array) |
 ## Divide and Conquer
 |  |
 | ------- |
