@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/KalpanaMishra01/LeetCode/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/KalpanaMishra01/LeetCode/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/KalpanaMishra01/LeetCode/tree/master/0485-max-consecutive-ones) |
+| [1051-height-checker](https://github.com/KalpanaMishra01/LeetCode/tree/master/1051-height-checker) |
 ## Hash Table
 |  |
 | ------- |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/KalpanaMishra01/LeetCode/tree/master/0075-sort-colors) |
 | [0217-contains-duplicate](https://github.com/KalpanaMishra01/LeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/KalpanaMishra01/LeetCode/tree/master/0242-valid-anagram) |
+| [1051-height-checker](https://github.com/KalpanaMishra01/LeetCode/tree/master/1051-height-checker) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -85,4 +87,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/KalpanaMishra01/LeetCode/tree/master/0075-sort-colors) |
+| [1051-height-checker](https://github.com/KalpanaMishra01/LeetCode/tree/master/1051-height-checker) |
+## Counting Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/KalpanaMishra01/LeetCode/tree/master/1051-height-checker) |
 <!---LeetCode Topics End-->
