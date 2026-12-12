@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/KalpanaMishra01/LeetCode/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/KalpanaMishra01/LeetCode/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/KalpanaMishra01/LeetCode/tree/master/0485-max-consecutive-ones) |
+| [0912-sort-an-array](https://github.com/KalpanaMishra01/LeetCode/tree/master/0912-sort-an-array) |
 | [1051-height-checker](https://github.com/KalpanaMishra01/LeetCode/tree/master/1051-height-checker) |
 ## Hash Table
 |  |
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/KalpanaMishra01/LeetCode/tree/master/0075-sort-colors) |
 | [0217-contains-duplicate](https://github.com/KalpanaMishra01/LeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/KalpanaMishra01/LeetCode/tree/master/0242-valid-anagram) |
+| [0912-sort-an-array](https://github.com/KalpanaMishra01/LeetCode/tree/master/0912-sort-an-array) |
 | [1051-height-checker](https://github.com/KalpanaMishra01/LeetCode/tree/master/1051-height-checker) |
 ## Prefix Sum
 |  |
@@ -91,5 +93,26 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting Sort
 |  |
 | ------- |
+| [0912-sort-an-array](https://github.com/KalpanaMishra01/LeetCode/tree/master/0912-sort-an-array) |
 | [1051-height-checker](https://github.com/KalpanaMishra01/LeetCode/tree/master/1051-height-checker) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/KalpanaMishra01/LeetCode/tree/master/0912-sort-an-array) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/KalpanaMishra01/LeetCode/tree/master/0912-sort-an-array) |
+## Merge Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/KalpanaMishra01/LeetCode/tree/master/0912-sort-an-array) |
+## Bucket Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/KalpanaMishra01/LeetCode/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/KalpanaMishra01/LeetCode/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
