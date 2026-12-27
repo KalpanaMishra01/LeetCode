@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0912-sort-an-array](https://github.com/KalpanaMishra01/LeetCode/tree/master/0912-sort-an-array) |
 | [1051-height-checker](https://github.com/KalpanaMishra01/LeetCode/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/KalpanaMishra01/LeetCode/tree/master/1122-relative-sort-array) |
+| [2073-time-needed-to-buy-tickets](https://github.com/KalpanaMishra01/LeetCode/tree/master/2073-time-needed-to-buy-tickets) |
 ## Hash Table
 |  |
 | ------- |
@@ -138,4 +139,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/KalpanaMishra01/LeetCode/tree/master/0020-valid-parentheses) |
+## Queue
+|  |
+| ------- |
+| [2073-time-needed-to-buy-tickets](https://github.com/KalpanaMishra01/LeetCode/tree/master/2073-time-needed-to-buy-tickets) |
+## Simulation
+|  |
+| ------- |
+| [2073-time-needed-to-buy-tickets](https://github.com/KalpanaMishra01/LeetCode/tree/master/2073-time-needed-to-buy-tickets) |
 <!---LeetCode Topics End-->
