@@ -1,18 +1,18 @@
 class Solution {
     public int timeRequiredToBuy(int[] tickets, int k) {
         int time = 0;
-        int data = tickets[k];
-        while(data != 0){
+        // int data = tickets[k];
+        while(tickets[k] != 0){
             for(int i = 0 ; i < tickets.length ; i++){
                 if(tickets[i] != 0){
                     tickets[i]--;
                     time++;
                 }
-                if(data == 1 && i == k){
+                if(tickets[k] == 0 && i == k){
                     return time;
                 }
             }
-            data--;
+            // data--;
         }
         return time;
     }
