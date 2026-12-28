@@ -52,7 +52,6 @@ class Solution {
 // 7. check whether the person is k or not , and completed tickets or not?
 // 8. if yes return time
 
-// Psuedocode
 
 
 
