@@ -10,7 +10,7 @@ class Solution {
     }
 
     private void backtrack(int index , int[] nums , List<Integer> temp){
-        if(index == nums.length){
+        if(index == nums.length){               // if it goes out of bound then stop not on last idx
             result.add(new ArrayList<>(temp));
             return;
         }
