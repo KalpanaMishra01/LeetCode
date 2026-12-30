@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/KalpanaMishra01/LeetCode/tree/master/0011-container-with-most-water) |
 | [0035-search-insert-position](https://github.com/KalpanaMishra01/LeetCode/tree/master/0035-search-insert-position) |
 | [0075-sort-colors](https://github.com/KalpanaMishra01/LeetCode/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/KalpanaMishra01/LeetCode/tree/master/0078-subsets) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/KalpanaMishra01/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0217-contains-duplicate](https://github.com/KalpanaMishra01/LeetCode/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/KalpanaMishra01/LeetCode/tree/master/0238-product-of-array-except-self) |
@@ -147,4 +148,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2073-time-needed-to-buy-tickets](https://github.com/KalpanaMishra01/LeetCode/tree/master/2073-time-needed-to-buy-tickets) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/KalpanaMishra01/LeetCode/tree/master/0078-subsets) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0078-subsets](https://github.com/KalpanaMishra01/LeetCode/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
