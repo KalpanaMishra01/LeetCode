@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/KalpanaMishra01/LeetCode/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/KalpanaMishra01/LeetCode/tree/master/0011-container-with-most-water) |
 | [0035-search-insert-position](https://github.com/KalpanaMishra01/LeetCode/tree/master/0035-search-insert-position) |
+| [0046-permutations](https://github.com/KalpanaMishra01/LeetCode/tree/master/0046-permutations) |
 | [0075-sort-colors](https://github.com/KalpanaMishra01/LeetCode/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/KalpanaMishra01/LeetCode/tree/master/0078-subsets) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/KalpanaMishra01/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -151,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0046-permutations](https://github.com/KalpanaMishra01/LeetCode/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/KalpanaMishra01/LeetCode/tree/master/0078-subsets) |
 ## Bit Manipulation
 |  |
