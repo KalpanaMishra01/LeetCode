@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/KalpanaMishra01/LeetCode/tree/master/0011-container-with-most-water) |
 | [0035-search-insert-position](https://github.com/KalpanaMishra01/LeetCode/tree/master/0035-search-insert-position) |
 | [0046-permutations](https://github.com/KalpanaMishra01/LeetCode/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/KalpanaMishra01/LeetCode/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/KalpanaMishra01/LeetCode/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/KalpanaMishra01/LeetCode/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/KalpanaMishra01/LeetCode/tree/master/0078-subsets) |
@@ -156,9 +157,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0046-permutations](https://github.com/KalpanaMishra01/LeetCode/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/KalpanaMishra01/LeetCode/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/KalpanaMishra01/LeetCode/tree/master/0078-subsets) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0078-subsets](https://github.com/KalpanaMishra01/LeetCode/tree/master/0078-subsets) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/KalpanaMishra01/LeetCode/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
